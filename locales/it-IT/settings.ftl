@@ -464,7 +464,6 @@ settings-check-now = Verifica ora
 settings-another-copy = Altra installazione
 settings-another-copy-desc = anarc è installato anche tramite { $kind }. Comando di disinstallazione: { $cmd }
 settings-whats-new = Novità
-settings-whats-new-in = Novità della versione { $version }
 
 ## About
 

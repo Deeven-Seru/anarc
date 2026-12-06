@@ -576,7 +576,6 @@ settings-another-copy-deb = the .deb
 settings-another-copy-arch = the Arch package
 settings-another-copy-rpm = the .rpm
 settings-whats-new = What's new
-settings-whats-new-in = What's new in { $version }
 
 ## About
 

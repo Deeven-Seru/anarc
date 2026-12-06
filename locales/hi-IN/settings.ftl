@@ -464,7 +464,6 @@ settings-check-now = अभी जांचें
 settings-another-copy = एक और प्रति
 settings-another-copy-desc = { $kind } से anarc भी इंस्टॉल किया गया है। उस प्रतिलिपि को हटाने के लिए, { $cmd } चलाएँ
 settings-whats-new = नया क्या है
-settings-whats-new-in = { $version } में नया क्या है
 
 ## About
 

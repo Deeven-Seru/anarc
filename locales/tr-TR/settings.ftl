@@ -461,7 +461,6 @@ settings-check-now = Şimdi kontrol et
 settings-another-copy = Başka bir kopya
 settings-another-copy-desc = anarc ayrıca { $kind }'den yüklenir. Bu kopyayı kaldırmak için { $cmd } komutunu çalıştırın
 settings-whats-new = Yenilikler
-settings-whats-new-in = { $version }'deki yenilikler
 
 ## About
 

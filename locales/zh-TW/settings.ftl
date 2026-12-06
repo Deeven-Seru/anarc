@@ -561,7 +561,6 @@ settings-another-copy-deb = .deb 那份
 settings-another-copy-arch = Arch 套件那份
 settings-another-copy-rpm = .rpm 那份
 settings-whats-new = 新功能
-settings-whats-new-in = { $version } 的新功能
 
 ## About
 

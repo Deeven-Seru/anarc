@@ -466,7 +466,6 @@ settings-check-now = Проверить сейчас
 settings-another-copy = Другая копия
 settings-another-copy-desc = anarc также установлен через { $kind }. Команда удаления этой копии: { $cmd }
 settings-whats-new = Что нового
-settings-whats-new-in = Что нового в { $version }
 
 ## About
 

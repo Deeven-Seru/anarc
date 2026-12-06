@@ -464,7 +464,6 @@ settings-check-now = Nu controleren
 settings-another-copy = Andere installatie
 settings-another-copy-desc = anarc is ook geïnstalleerd via { $kind }. Verwijderopdracht: { $cmd }
 settings-whats-new = Nieuw in deze versie
-settings-whats-new-in = Nieuw in { $version }
 
 ## About
 

@@ -464,7 +464,6 @@ settings-check-now = 立即检查
 settings-another-copy = 另一份
 settings-another-copy-desc = anarc 也是从 { $kind } 安装的。要删除该副本，请运行 { $cmd }
 settings-whats-new = 最新消息
-settings-whats-new-in = { $version } 的新功能
 
 ## About
 

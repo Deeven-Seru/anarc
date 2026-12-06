@@ -461,7 +461,6 @@ settings-check-now = 지금 확인하세요
 settings-another-copy = 또 다른 사본
 settings-another-copy-desc = anarc는 { $kind }에서도 설치됩니다. 해당 복사본을 제거하려면 { $cmd }를 실행하세요.
 settings-whats-new = 새로운 소식
-settings-whats-new-in = { $version }의 새로운 기능
 
 ## About
 

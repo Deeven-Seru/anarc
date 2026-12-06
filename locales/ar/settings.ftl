@@ -468,7 +468,6 @@ settings-check-now = التحقق الآن
 settings-another-copy = نسخة أخرى
 settings-another-copy-desc = تطبيق anarc مثبّت أيضًا من { $kind }. لإزالة تلك النسخة، شغّل { $cmd }
 settings-whats-new = ما الجديد
-settings-whats-new-in = ما الجديد في { $version }
 
 ## About
 

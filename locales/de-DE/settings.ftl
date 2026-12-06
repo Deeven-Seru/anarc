@@ -507,7 +507,6 @@ settings-another-copy-desc = anarc wurde auch über { $kind } installiert. Befeh
 settings-another-copy-deb = das .deb-Paket
 settings-another-copy-arch = das Arch-Paket
 settings-whats-new = Neuerungen
-settings-whats-new-in = Neu in { $version }
 
 ## About
 

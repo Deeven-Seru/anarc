@@ -461,7 +461,6 @@ settings-check-now = 今すぐ確認
 settings-another-copy = 別のインストール
 settings-another-copy-desc = anarc は { $kind } からもインストールされています。削除コマンド：{ $cmd }
 settings-whats-new = 新機能
-settings-whats-new-in = { $version } の新機能
 
 ## About
 

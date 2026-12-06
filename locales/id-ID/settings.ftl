@@ -548,7 +548,6 @@ settings-another-copy-desc = anarc juga terpasang melalui { $kind }. Untuk mengh
 settings-another-copy-deb = paket .deb
 settings-another-copy-arch = paket Arch
 settings-whats-new = Yang baru
-settings-whats-new-in = Yang baru di { $version }
 
 
 ## About

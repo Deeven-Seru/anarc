@@ -461,7 +461,6 @@ settings-check-now = ตรวจสอบเลย
 settings-another-copy = อีกฉบับหนึ่ง
 settings-another-copy-desc = anarc ได้รับการติดตั้งจาก { $kind } ด้วย หากต้องการลบสำเนานั้น ให้รัน { $cmd }
 settings-whats-new = มีอะไรใหม่
-settings-whats-new-in = มีอะไรใหม่ใน { $version }
 
 ## About
 

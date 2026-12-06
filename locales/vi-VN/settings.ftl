@@ -461,7 +461,6 @@ settings-check-now = Kiểm tra ngay
 settings-another-copy = Một bản khác
 settings-another-copy-desc = anarc cũng được cài đặt từ { $kind }. Để xóa bản sao đó, hãy chạy { $cmd }
 settings-whats-new = Có gì mới
-settings-whats-new-in = { $version } có gì mới
 
 ## About
 

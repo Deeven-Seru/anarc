@@ -464,7 +464,6 @@ settings-check-now = Verificar agora
 settings-another-copy = Outra cópia
 settings-another-copy-desc = O anarc também está instalado de { $kind }. Para remover essa cópia, execute { $cmd }
 settings-whats-new = Novidades
-settings-whats-new-in = Novidades em { $version }
 
 ## About
 
