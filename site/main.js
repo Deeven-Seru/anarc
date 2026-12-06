@@ -1,4 +1,4 @@
-/* ytm-rs site. No framework, no build step. */
+/* anarc site. No framework, no build step. */
 (() => {
   "use strict";
 
@@ -488,7 +488,7 @@ void main(){
   }));
 
   /* ---------------- live GitHub data ---------------- */
-  const REPO = "grapedjuice/ytm-rs";
+  const REPO = "deevenseru/anarc";
   const cached = (key, url) => {
     try {
       const hit = JSON.parse(sessionStorage.getItem(key) || "null");

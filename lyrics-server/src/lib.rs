@@ -1,4 +1,4 @@
-//! ytm-rs lyrics proxy. Sits in front of the Better Lyrics API: clients call this
+//! anarc lyrics proxy. Sits in front of the Better Lyrics API: clients call this
 //! worker, which answers from KV and only calls the API on a miss. See README.md.
 
 use futures_util::future::join_all;
@@ -29,13 +29,13 @@ const MAX_DURATION_SECS: u32 = 7200;
 const DEFAULT_RETRY_AFTER: &str = "60";
 /// The longest wait (seconds) passed on from an upstream `Retry-After`.
 const MAX_RETRY_AFTER_SECS: u64 = 3600;
-const USER_AGENT: &str = concat!("ytm-rs-lyrics-proxy/", env!("CARGO_PKG_VERSION"), " (+https://github.com/grapedjuice/ytm-rs)");
+const USER_AGENT: &str = concat!("anarc-lyrics-proxy/", env!("CARGO_PKG_VERSION"), " (+https://github.com/deevenseru/anarc)");
 
 #[event(fetch)]
 async fn fetch(mut req: Request, env: Env, _ctx: Context) -> Result<Response> {
     let path = req.url()?.path().to_owned();
     match (req.method(), path.as_str()) {
-        (Method::Get, "/") => Response::ok("ytm-rs lyrics proxy"),
+        (Method::Get, "/") => Response::ok("anarc lyrics proxy"),
         (Method::Post, "/v2/lyrics") => lyrics(&mut req, &env).await,
         (Method::Post, "/invalidate") => invalidate(&mut req, &env).await,
         _ => Response::error("not found", 404),

@@ -554,7 +554,7 @@ impl Client {
             }
             form.push(("alwaysFetchMetadata", "false".to_owned()));
             form.push(("token", jwt.clone()));
-            let resp = self.http.post(format!("{API}v2/lyrics")).header(reqwest::header::USER_AGENT, concat!("ytm-rs/", env!("CARGO_PKG_VERSION"), " (+https://github.com/grapedjuice/ytm-rs)")).form(&form).timeout(Duration::from_secs(20)).send().await?;
+            let resp = self.http.post(format!("{API}v2/lyrics")).header(reqwest::header::USER_AGENT, concat!("anarc/", env!("CARGO_PKG_VERSION"), " (+https://github.com/deevenseru/anarc)")).form(&form).timeout(Duration::from_secs(20)).send().await?;
             if resp.status() == reqwest::StatusCode::FORBIDDEN && attempt == 0 {
                 jwt = self.token(true).await?;
                 continue;
@@ -641,7 +641,7 @@ impl Client {
             .get(LRCLIB_SEARCH)
             .query(&[("track_name", title), ("artist_name", artist)])
             // LRCLib asks clients to say who they are.
-            .header(reqwest::header::USER_AGENT, concat!("ytm-rs/", env!("CARGO_PKG_VERSION"), " (https://github.com/grapedjuice/ytm-rs)"))
+            .header(reqwest::header::USER_AGENT, concat!("anarc/", env!("CARGO_PKG_VERSION"), " (https://github.com/deevenseru/anarc)"))
             .timeout(Duration::from_secs(10))
             .send()
             .await?

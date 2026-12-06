@@ -1,4 +1,4 @@
-# ytm-rs lyrics proxy
+# anarc lyrics proxy
 
 A caching proxy in front of the Better Lyrics API. It's a Cloudflare Worker written in Rust
 with [workers-rs](https://github.com/cloudflare/workers-rs). Clients call this worker, which
@@ -179,7 +179,7 @@ npx wrangler secret put INVALIDATE_SECRET
 npx wrangler deploy
 ```
 
-The worker comes up at `https://ytm-rs-lyrics.<your-subdomain>.workers.dev`.
+The worker comes up at `https://anarc-lyrics.<your-subdomain>.workers.dev`.
 
 ## Develop and test
 
