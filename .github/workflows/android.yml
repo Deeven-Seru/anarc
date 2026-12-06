@@ -27,6 +27,10 @@ jobs:
           java-version: "21"
 
       - uses: android-actions/setup-android@v3
+        with:
+          # The SDK's old "tools" package no longer exists; AGP installs the
+          # platform and build tools it needs once the licenses are accepted.
+          packages: platform-tools
 
       - uses: gradle/actions/setup-gradle@v4
 
