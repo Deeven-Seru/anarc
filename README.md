@@ -31,6 +31,8 @@
 
 Most YouTube Music desktop apps are the website running in a hidden browser. anarc draws everything itself, so it starts quickly, stays light and leaves your memory for everything else.
 
+There is also an Android app in [`android/`](android/), built with Gradle.
+
 | | anarc | YouTube Music in Chrome | Pear Desktop |
 | --- | --- | --- | --- |
 | Memory with a song playing | **~130 MB** | 496 MB | 638 MB |

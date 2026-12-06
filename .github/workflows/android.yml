@@ -1,0 +1,48 @@
+name: Android
+
+# Builds the Android app in android/ on a hosted runner and keeps the APK as an
+# artifact. The desktop app has its own Release workflow; this one never publishes.
+
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/android.yml"]
+  pull_request:
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Debug keystore
+        run: |
+          mkdir -p ~/.android
+          [ -f ~/.android/debug.keystore ] || keytool -genkeypair \
+            -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey \
+            -keypass android -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Build
+        run: ./gradlew :app:assembleFossDebug --stacktrace
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: anarc-android-debug
+          path: android/app/build/outputs/apk/foss/debug/*.apk
+          if-no-files-found: error
