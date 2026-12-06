@@ -103,7 +103,7 @@ rustPlatform.buildRustPackage {
 
   meta = {
     description = "Native YouTube Music client";
-    homepage = "https://github.com/deevenseru/anarc";
+    homepage = "https://github.com/Deeven-Seru/anarc";
     license = lib.licenses.gpl3Only;
     mainProgram = "anarc";
     platforms = lib.platforms.linux;

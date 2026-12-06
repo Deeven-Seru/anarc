@@ -5,20 +5,20 @@
   <p>Built in Rust with egui and rodio. No Electron, no browser-based player, and around 130 MB of memory while playing.</p>
 
   <p>
-    <a href="https://github.com/deevenseru/anarc/releases/latest"><img src="https://img.shields.io/github/v/release/deevenseru/anarc?style=flat-square&color=ff4e45" alt="Latest release"></a>
-    <a href="https://github.com/deevenseru/anarc/releases"><img src="https://img.shields.io/github/downloads/deevenseru/anarc/total?style=flat-square&color=ff4e45" alt="Downloads"></a>
+    <a href="https://github.com/Deeven-Seru/anarc/releases/latest"><img src="https://img.shields.io/github/v/release/Deeven-Seru/anarc?style=flat-square&color=ff4e45" alt="Latest release"></a>
+    <a href="https://github.com/Deeven-Seru/anarc/releases"><img src="https://img.shields.io/github/downloads/Deeven-Seru/anarc/total?style=flat-square&color=ff4e45" alt="Downloads"></a>
     <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-333?style=flat-square" alt="Platforms">
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/deevenseru/anarc?style=flat-square&color=333" alt="License: GPL-3.0"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/Deeven-Seru/anarc?style=flat-square&color=333" alt="License: GPL-3.0"></a>
     <a href="https://discord.gg/wj9ycNgHV6"><img src="https://img.shields.io/badge/Discord-join-5865f2?style=flat-square&logo=discord&logoColor=white" alt="Join the Discord"></a>
   </p>
 
   <p>
-    <a href="https://deevenseru.github.io/anarc/">Website</a> ·
-    <a href="https://github.com/deevenseru/anarc/releases/latest">Download</a> ·
+    <a href="https://deeven-seru.github.io/anarc/">Website</a> ·
+    <a href="https://github.com/Deeven-Seru/anarc/releases/latest">Download</a> ·
     <a href="#features">Features</a> ·
     <a href="#installation">Installation</a> ·
     <a href="#building-from-source">Build from source</a> ·
-    <a href="https://github.com/deevenseru/anarc/discussions">Discussions</a> ·
+    <a href="https://github.com/Deeven-Seru/anarc/discussions">Discussions</a> ·
     <a href="https://discord.gg/wj9ycNgHV6">Discord</a>
   </p>
 </div>
@@ -105,7 +105,7 @@ Most YouTube Music desktop apps are the website running in a hidden browser. ana
 
 ## Installation
 
-Downloads for every platform are on the [latest release](https://github.com/deevenseru/anarc/releases/latest). Once installed, anarc keeps itself up to date; you can turn this off, or switch to nightly builds, in **Settings › About › Updates**.
+Downloads for every platform are on the [latest release](https://github.com/Deeven-Seru/anarc/releases/latest). Once installed, anarc keeps itself up to date; you can turn this off, or switch to nightly builds, in **Settings › About › Updates**.
 
 Update checks use GitHub's API, which allows 60 requests an hour without a token, shared by everyone on your IP address. Behind a busy VPN, proxy or shared network, that can run out. If Settings says GitHub is limiting update checks, create a [personal access token](https://github.com/settings/personal-access-tokens/new) (it needs no permissions; public repositories only) and set it as the `YTM_GITHUB_TOKEN` environment variable. anarc sends it only to `api.github.com`.
 
@@ -137,7 +137,7 @@ Sign-ins are kept in your login Keychain. Jam links don't open the app on macOS 
 <summary><b>Linux</b></summary>
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/deevenseru/anarc/main/linux/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Deeven-Seru/anarc/main/linux/install.sh | sh
 ```
 
 This installs anarc for your user (no root) in `~/.local/lib/anarc`, with a `anarc` command and an app menu entry. If WebKitGTK, other required libraries or desktop-file-utils (which lets the browser open jam links in the app) are missing, it installs them too (that step asks for your password). You can also download `anarc-<version>-linux-x86_64.tar.gz`, extract it and run `./install.sh`.
@@ -189,7 +189,7 @@ Sign-ins are still kept by the system (Credential Manager, Keychain or your keyr
 You need the [Rust toolchain](https://rustup.rs/).
 
 ```sh
-git clone https://github.com/deevenseru/anarc.git
+git clone https://github.com/Deeven-Seru/anarc.git
 cd anarc
 ```
 
@@ -251,7 +251,7 @@ The relay in `server/` is a separate Cloudflare Worker, also in Rust ([workers-r
 
 ## Contributing
 
-Found a bug or have an idea? [Open an issue](https://github.com/deevenseru/anarc/issues). Questions, or a setup to show off? Head to [Discussions](https://github.com/deevenseru/anarc/discussions), or chat with us on [Discord](https://discord.gg/wj9ycNgHV6). Pull requests are welcome: see [Contributing to anarc](CONTRIBUTING.md) for how. So are translations: see [Translating anarc](TRANSLATING.md).
+Found a bug or have an idea? [Open an issue](https://github.com/Deeven-Seru/anarc/issues). Questions, or a setup to show off? Head to [Discussions](https://github.com/Deeven-Seru/anarc/discussions), or chat with us on [Discord](https://discord.gg/wj9ycNgHV6). Pull requests are welcome: see [Contributing to anarc](CONTRIBUTING.md) for how. So are translations: see [Translating anarc](TRANSLATING.md).
 
 ## License
 
@@ -270,11 +270,11 @@ anarc is licensed under [GPL-3.0](LICENSE).
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=deevenseru%2Fanarc&type=date&legend=bottom-right">
+<a href="https://www.star-history.com/?repos=Deeven-Seru%2Fanarc&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=deevenseru/anarc&type=date&theme=dark&legend=bottom-right" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=deevenseru/anarc&type=date&legend=bottom-right" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=deevenseru/anarc&type=date&legend=bottom-right" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Deeven-Seru/anarc&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Deeven-Seru/anarc&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Deeven-Seru/anarc&type=date&legend=bottom-right" />
  </picture>
 </a>
 
@@ -327,4 +327,4 @@ Thanks to everyone who has sent code, features and fixes to anarc.
   <a href="https://github.com/Adiker"><img src="https://github.com/Adiker.png?size=96" width="48" height="48" alt="Adiker" title="Adiker" /></a>
 </p>
 
-See everyone on the [contributors page](https://github.com/deevenseru/anarc/graphs/contributors).
+See everyone on the [contributors page](https://github.com/Deeven-Seru/anarc/graphs/contributors).

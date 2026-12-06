@@ -11,7 +11,7 @@
 	<key>CFBundleIconFile</key>
 	<string>anarc</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.deevenseru.anarc</string>
+	<string>me.deeven.anarc</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>

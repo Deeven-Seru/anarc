@@ -66,13 +66,13 @@ cat > "$pkg/DEBIAN/control" <<EOF
 Package: anarc
 Version: $epoch$debver
 Architecture: $arch
-Maintainer: deeven seru <deevenseru@users.noreply.github.com>
+Maintainer: deeven seru <Deeven-Seru@users.noreply.github.com>
 Installed-Size: $(du -sk "$pkg/usr" | cut -f1)
 Depends: $depends
 Recommends: pulseaudio-utils
 Section: sound
 Priority: optional
-Homepage: https://github.com/deevenseru/anarc
+Homepage: https://github.com/Deeven-Seru/anarc
 Description: Native YouTube Music client
  A fast, native YouTube Music client.
 EOF

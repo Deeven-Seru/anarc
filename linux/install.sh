@@ -6,11 +6,11 @@
 #
 # Run it from the extracted download, or straight from the web, which fetches the
 # latest release first:
-#   curl -fsSL https://raw.githubusercontent.com/deevenseru/anarc/main/linux/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Deeven-Seru/anarc/main/linux/install.sh | sh
 # `install.sh --uninstall` removes it again.
 set -e
 
-repo=deevenseru/anarc
+repo=Deeven-Seru/anarc
 data=${XDG_DATA_HOME:-$HOME/.local/share}
 lib=$HOME/.local/lib/anarc
 bin=$HOME/.local/bin

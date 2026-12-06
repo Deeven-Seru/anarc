@@ -28,7 +28,7 @@ cd smoke && cargo run         # end-to-end smoke test against it (JAM_URL overri
 
 ## Metrics
 
-The dashboard is [deevenseru.github.io/anarc/jam/stats](https://deevenseru.github.io/anarc/jam/stats/) (`site/jam/stats/`).
+The dashboard is [deeven-seru.github.io/anarc/jam/stats](https://deeven-seru.github.io/anarc/jam/stats/) (`site/jam/stats/`).
 `GET /stats` returns aggregate JSON from a single `Stats` Durable Object: live rooms and
 listeners (and the biggest room), totals (rooms created, joins, guest joins, rooms ended,
 sessions and their average length), all-time peaks, and the last 30 days of rooms, joins

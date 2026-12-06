@@ -29,7 +29,7 @@ const MAX_DURATION_SECS: u32 = 7200;
 const DEFAULT_RETRY_AFTER: &str = "60";
 /// The longest wait (seconds) passed on from an upstream `Retry-After`.
 const MAX_RETRY_AFTER_SECS: u64 = 3600;
-const USER_AGENT: &str = concat!("anarc-lyrics-proxy/", env!("CARGO_PKG_VERSION"), " (+https://github.com/deevenseru/anarc)");
+const USER_AGENT: &str = concat!("anarc-lyrics-proxy/", env!("CARGO_PKG_VERSION"), " (+https://github.com/Deeven-Seru/anarc)");
 
 #[event(fetch)]
 async fn fetch(mut req: Request, env: Env, _ctx: Context) -> Result<Response> {

@@ -60,9 +60,9 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
 use sha2::{Digest, Sha256};
 
-const ALL_RELEASES: &str = "https://api.github.com/repos/deevenseru/anarc/releases";
-const BY_TAG: &str = "https://api.github.com/repos/deevenseru/anarc/releases/tags/v";
-pub const RELEASES: &str = "https://github.com/deevenseru/anarc/releases";
+const ALL_RELEASES: &str = "https://api.github.com/repos/Deeven-Seru/anarc/releases";
+const BY_TAG: &str = "https://api.github.com/repos/Deeven-Seru/anarc/releases/tags/v";
+pub const RELEASES: &str = "https://github.com/Deeven-Seru/anarc/releases";
 
 /// The first argument of the staged helper (see [`apply_main`]).
 const APPLY_FLAG: &str = "--apply-update";
@@ -1121,7 +1121,7 @@ mod tests {
         assert!(!in_flatpak(&info, false));
         assert!(in_flatpak(&info, true));
         std::fs::write(&info, "[Application]
-name=com.deevenseru.anarc
+name=me.deeven.anarc
 ").unwrap();
         assert!(in_flatpak(&info, false));
         // A folder by that name isn't the file.
