@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>anarc: a fast, native YouTube Music desktop app for Windows, macOS and Linux</title>
-<meta name="description" content="anarc is a free, open-source YouTube Music desktop client written in Rust for Windows, macOS and Linux. A 14 MB download with word-by-word synced lyrics, romanization, 30 themes and no Electron.">
-<meta name="keywords" content="YouTube Music desktop app, YouTube Music client, YouTube Music Windows, YouTube Music Mac, YouTube Music Linux, native YouTube Music player, Rust music player, egui, synced lyrics, romanized lyrics, Electron alternative, open source">
+<meta name="description" content="anarc is a free YouTube Music desktop client written in Rust for Windows, macOS and Linux. A 14 MB download with word-by-word synced lyrics, romanization, 30 themes and no Electron.">
+<meta name="keywords" content="YouTube Music desktop app, YouTube Music client, YouTube Music Windows, YouTube Music Mac, YouTube Music Linux, native YouTube Music player, Rust music player, egui, synced lyrics, romanized lyrics, Electron alternative">
 <link rel="canonical" href="https://deeven-seru.github.io/anarc/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="deeven seru">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="anarc">
 <meta property="og:title" content="anarc: YouTube Music, without the browser">
-<meta property="og:description" content="A native YouTube Music desktop app for Windows, macOS and Linux, written in Rust. Word-by-word synced lyrics with romanization, 30 themes, free and open source.">
+<meta property="og:description" content="A native YouTube Music desktop app for Windows, macOS and Linux, written in Rust. Word-by-word synced lyrics with romanization and 30 themes.">
 <meta property="og:url" content="https://deeven-seru.github.io/anarc/">
 <meta property="og:image" content="https://deeven-seru.github.io/anarc/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="anarc, a native YouTube Music app, showing synced Japanese lyrics with romanization">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="anarc: YouTube Music, without the browser">
-<meta name="twitter:description" content="A native YouTube Music desktop app for Windows, macOS and Linux, written in Rust. Word-by-word lyrics, 30 themes, open source.">
+<meta name="twitter:description" content="A native YouTube Music desktop app for Windows, macOS and Linux, written in Rust. Word-by-word lyrics and 30 themes.">
 <meta name="twitter:image" content="https://deeven-seru.github.io/anarc/og.png">
 
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -56,7 +56,6 @@
       "url": "https://deeven-seru.github.io/anarc/",
       "downloadUrl": "https://github.com/Deeven-Seru/anarc/releases/latest",
       "installUrl": "https://github.com/Deeven-Seru/anarc/releases/latest",
-      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "isAccessibleForFree": true,
       "image": "https://deeven-seru.github.io/anarc/og.png",
       "screenshot": [
@@ -73,7 +72,6 @@
       "name": "anarc",
       "codeRepository": "https://github.com/Deeven-Seru/anarc",
       "programmingLanguage": "Rust",
-      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "targetProduct": { "@id": "https://deeven-seru.github.io/anarc/#app" }
     },
     {
@@ -84,7 +82,7 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is anarc free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. anarc is free and open source under the GPL-3.0 license. There are no ads, accounts or paid tiers in the app itself." } },
+        { "@type": "Question", "name": "Is anarc free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. anarc is free to use. There are no ads, accounts or paid tiers in the app itself." } },
         { "@type": "Question", "name": "Is anarc an official YouTube Music app?", "acceptedAnswer": { "@type": "Answer", "text": "No. anarc is an unofficial client built by an independent developer. It talks to the same services music.youtube.com uses, so changes on YouTube's side can occasionally affect playback, sign-in or lyrics." } },
         { "@type": "Question", "name": "Do I need YouTube Premium to use anarc?", "acceptedAnswer": { "@type": "Answer", "text": "No. You can browse, search and play without signing in. Signing in unlocks your home feed, library, likes and history. If your account has Premium, Premium-only songs play natively and everything plays at 256 kbps." } },
         { "@type": "Question", "name": "Does anarc run on macOS or Linux?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every release has a Windows installer, a macOS disk image for Apple silicon and Intel (macOS 11 or later), and Linux builds: a one-line installer, .deb, .rpm, Arch package and AppImage. Each platform also has a portable download." } },
@@ -143,7 +141,7 @@
       </a>
       <a class="btn btn--ghost btn--lg" href="https://github.com/Deeven-Seru/anarc" rel="noopener">View source</a>
     </div>
-    <p class="hero__meta">Free and open source · GPL-3.0 · No account needed to listen</p>
+    <p class="hero__meta">Free · No account needed to listen</p>
   </div>
 
   <div class="scrollframe" data-scrollframe>
@@ -595,7 +593,7 @@
     <img class="dl__icon" src="icon-512.png" alt="" width="96" height="96" loading="lazy">
     <p class="eyebrow">/0.5 Download</p>
     <h2 id="download-title">Get anarc</h2>
-    <p class="dl__ver"><span data-rel hidden><span data-version></span><span data-date-wrap hidden> · <span data-date></span></span> · </span>Free and open source</p>
+    <p class="dl__ver"><span data-rel hidden><span data-version></span><span data-date-wrap hidden> · <span data-date></span></span> · </span>Free</p>
 
     <div class="platforms">
       <a class="platform" href="https://github.com/Deeven-Seru/anarc/releases/latest" data-os="windows" rel="noopener">
@@ -631,7 +629,7 @@
     <h2 id="faq-title">Questions, answered.</h2>
   </div>
   <div class="faq__list">
-    <details open><summary>Is anarc free?</summary><div class="faq__a"><p>Yes. anarc is free and open source under the GPL-3.0 license. The app has no ads, accounts or paid tiers of its own.</p></div></details>
+    <details open><summary>Is anarc free?</summary><div class="faq__a"><p>Yes. anarc is free to use. The app has no ads, accounts or paid tiers of its own.</p></div></details>
     <details><summary>Is it an official YouTube Music app?</summary><div class="faq__a"><p>No. anarc is an unofficial client built by an independent developer. It talks to the same services music.youtube.com uses, so changes on YouTube's side can occasionally affect playback, sign-in or lyrics.</p></div></details>
     <details><summary>Do I need YouTube Premium?</summary><div class="faq__a"><p>No. You can browse, search and play without signing in. Signing in unlocks your home feed, library, likes and history. If your account has Premium, Premium-only songs play natively and everything plays at 256 kbps.</p></div></details>
     <details><summary>Does it run on macOS or Linux?</summary><div class="faq__a"><p>Yes. Every release has a Windows installer, a macOS disk image for Apple silicon and Intel (macOS 11 or later), and Linux builds: a one-line installer, .deb, .rpm, Arch package and AppImage. Each platform also has a portable download. The macOS app isn't notarized yet, so the first time, right-click it and choose Open.</p></div></details>
@@ -653,8 +651,6 @@
       <a href="https://github.com/Deeven-Seru/anarc" rel="noopener">GitHub</a>
       <a href="https://github.com/Deeven-Seru/anarc/releases" rel="noopener">Releases</a>
       <a href="https://github.com/Deeven-Seru/anarc/issues" rel="noopener">Report a bug</a>
-      <a href="https://discord.gg/wj9ycNgHV6" rel="noopener">Discord</a>
-      <a href="https://github.com/Deeven-Seru/anarc/blob/main/LICENSE" rel="noopener">GPL-3.0</a>
     </nav>
     <p class="footer__fine">anarc is an independent, unofficial client. It isn't affiliated with or endorsed by YouTube or Google. Themes are adapted from the <a href="https://github.com/better-lyrics/themes" rel="noopener">Better Lyrics theme store</a>, with credit to each creator. Album art in screenshots belongs to its owners.</p>
   </div>
