@@ -503,9 +503,9 @@ void main(){
   const fresh = (savedAt) => typeof savedAt === "number" && savedAt <= Date.now() + 60000 && Date.now() - savedAt < SAVED_MAX_AGE;
   // The visitor's own platform leads: the hero button names it and its download card is highlighted.
   const ua = navigator.userAgentData?.platform || navigator.platform || navigator.userAgent;
-  const os = /iPhone|iPad|Android/i.test(navigator.userAgent) ? null : /mac/i.test(ua) ? "macos" : /win/i.test(ua) ? "windows" : /linux|x11/i.test(ua) ? "linux" : null;
+  const os = /iPhone|iPad/i.test(navigator.userAgent) ? null : /Android/i.test(navigator.userAgent) ? "android" : /mac/i.test(ua) ? "macos" : /win/i.test(ua) ? "windows" : /linux|x11/i.test(ua) ? "linux" : null;
   if (os) {
-    const name = { windows: "Windows", macos: "macOS", linux: "Linux" }[os];
+    const name = { windows: "Windows", macos: "macOS", linux: "Linux", android: "Android" }[os];
     $$("[data-os-label]").forEach((el) => (el.textContent = `Download for ${name}`));
     $$(`[data-os="${os}"]`).forEach((el) => el.classList.add("is-yours"));
   }
@@ -533,6 +533,7 @@ void main(){
     const builds = {
       windows: { x86: find(/setup-[\d.]+\.exe$/i), arm: find(/setup-[\d.]+-arm64\.exe$/i) },
       macos: { arm: find(/setup-[\d.]+-macos-aarch64\.dmg$/i), x86: find(/setup-[\d.]+-macos-x86_64\.dmg$/i) },
+      android: { apk: find(/^anarc\.apk$/i) },
     };
     const show = (name, file) => {
       if (!file) return;
@@ -544,6 +545,7 @@ void main(){
     // Macs default to Apple silicon, everything else to x64; Chromium reports the CPU and corrects it.
     show("windows", builds.windows.x86);
     show("macos", builds.macos.arm);
+    show("android", builds.android.apk);
     // Linux keeps the releases page: its card names formats (.deb, .rpm, Arch, AppImage) that no single file matches.
     navigator.userAgentData?.getHighEntropyValues?.(["architecture"]).then((h) => {
       if (os === "windows" && h.architecture === "arm") show("windows", builds.windows.arm);
