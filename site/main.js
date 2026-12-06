@@ -558,10 +558,12 @@ void main(){
       windows: { x86: find(/setup-[\d.]+\.exe$/i), arm: find(/setup-[\d.]+-arm64\.exe$/i) },
       macos: { arm: find(/setup-[\d.]+-macos-aarch64\.dmg$/i), x86: find(/setup-[\d.]+-macos-x86_64\.dmg$/i) },
     };
-    const show = (os, file) => {
+    const show = (name, file) => {
       if (!file) return;
-      $$(`[data-os="${os}"]`).forEach((a) => (a.href = file.browser_download_url));
-      $$(`[data-size="${os}"]`).forEach((el) => (el.textContent = `${(file.size / 1048576).toFixed(1)} MB`));
+      $$(`[data-os="${name}"]`).forEach((a) => (a.href = file.browser_download_url));
+      $$(`[data-size="${name}"]`).forEach((el) => (el.textContent = `${(file.size / 1048576).toFixed(1)} MB`));
+      // The hero button downloads the installer for this machine in one click.
+      if (name === os) $$("[data-dl]").forEach((a) => (a.href = file.browser_download_url));
     };
     // Macs default to Apple silicon, everything else to x64; Chromium reports the CPU and corrects it.
     show("windows", builds.windows.x86);
