@@ -498,33 +498,9 @@ void main(){
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((data) => { try { sessionStorage.setItem(key, JSON.stringify({ at: Date.now(), data })); } catch {} return data; });
   };
-  // stars are fetched fresh (GitHub caches 60 s) and again when you come back to the tab, e.g. after starring
-  try { sessionStorage.removeItem("anarc-repo"); } catch {} // stale count saved by an older version of this script
-  // The last count we saw is shown at once; with nothing saved the count stays hidden until the fetch lands.
-  const showStars = (n) => $$("[data-stars]").forEach((el) => (el.textContent = n.toLocaleString()));
-  // Saved values older than a week are ignored, so a stale count or release never lingers.
+  // Saved values older than a week are ignored, so a stale release never lingers.
   const SAVED_MAX_AGE = 7 * 24 * 60 * 60 * 1000;
   const fresh = (savedAt) => typeof savedAt === "number" && savedAt <= Date.now() + 60000 && Date.now() - savedAt < SAVED_MAX_AGE;
-  try {
-    const saved = JSON.parse(localStorage.getItem("anarc-stars") || "null"); // older versions saved a bare number: no date, so it counts as expired
-    if (saved && typeof saved === "object" && typeof saved.n === "number" && saved.n >= 0 && fresh(saved.savedAt)) showStars(saved.n);
-  } catch {}
-  let starsAt = 0;
-  const loadStars = () => {
-    if (Date.now() - starsAt < 30000) return;
-    starsAt = Date.now();
-    fetch(`https://api.github.com/repos/${REPO}`, { headers: { Accept: "application/vnd.github+json" }, cache: "no-cache" })
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((r) => {
-        if (typeof r.stargazers_count !== "number") return;
-        showStars(r.stargazers_count);
-        try { localStorage.setItem("anarc-stars", JSON.stringify({ n: r.stargazers_count, savedAt: Date.now() })); } catch {}
-      })
-      .catch(() => {});
-  };
-  loadStars();
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) loadStars(); });
-  addEventListener("focus", loadStars);
   // The visitor's own platform leads: the hero button names it and its download card is highlighted.
   const ua = navigator.userAgentData?.platform || navigator.platform || navigator.userAgent;
   const os = /iPhone|iPad|Android/i.test(navigator.userAgent) ? null : /mac/i.test(ua) ? "macos" : /win/i.test(ua) ? "windows" : /linux|x11/i.test(ua) ? "linux" : null;
