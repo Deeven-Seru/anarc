@@ -40,8 +40,8 @@ android {
         applicationId = applicationIdOverride ?: "me.deeven.anarc"
         minSdk = 26
         targetSdk = 36
-        versionCode = 30
-        versionName = "0.9.2.2"
+        versionCode = 31
+        versionName = "0.9.3"
         val baseVersionName = requireNotNull(versionName)
         buildConfigField("String", "BASE_VERSION_NAME", "\"$baseVersionName\"")
         buildCommit?.let { versionName = "$baseVersionName+$it" }
